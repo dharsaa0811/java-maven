@@ -3,4 +3,4 @@ WORKDIR /app
 COPY pom.xml .
 COPY src ./src
 RUN mvn clean package
-CMD ["java", "-jar", "target/java-demo-1.0.jar"
+CMD ["java", "-jar", "target/java-demo-1.0.jar"]
